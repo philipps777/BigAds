@@ -47,7 +47,7 @@ Opening `index.html` directly can work in some browsers, but using a local serve
 
 On page load, the interstitial is scheduled for 10 seconds later. It remains visible for 10 seconds and closes automatically. The close button becomes available after 5 seconds. Reloading the page schedules another advertisement.
 
-A random image is selected from `images/3.jpg`, `images/4.jpg`, `images/6.jpg`, and `images/8.jpg` for each advertisement.
+A random image is selected for each advertisement.
 
 The following demo events are written to `console.log`:
 
