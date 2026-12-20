@@ -58,7 +58,16 @@ The following demo events are written to `console.log`:
 
 ## Publishing
 
-The project can be hosted by GitHub Pages by enabling Pages for the repository and selecting the appropriate branch and root directory.
+The repository includes a GitHub Actions workflow at `.github/workflows/pages.yml` that deploys the site to GitHub Pages.
+
+After pushing this workflow to `main`, open the repository on GitHub:
+
+1. Go to **Settings → Pages**.
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+3. Open **Actions** and run `Deploy BigAds to GitHub Pages` once if needed.
+4. The live URL will be shown on the workflow run and in **Settings → Pages**.
+
+The workflow runs automatically for every push to `main` and can also be started manually.
 
 ## Media and rights
 
